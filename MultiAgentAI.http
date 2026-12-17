@@ -1,0 +1,6 @@
+@MultiAgentAI_HostAddress = http://localhost:5062
+
+GET {{MultiAgentAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
